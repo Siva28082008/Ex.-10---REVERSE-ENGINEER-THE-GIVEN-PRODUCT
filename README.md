@@ -1,6 +1,6 @@
 # Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+### DATE: 03-12-2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -33,10 +33,12 @@
 ## Input:
 
 ### Output:
+<img width="1919" height="944" alt="{CDFD3338-AB83-4270-8C99-648DD3D65602}" src="https://github.com/user-attachments/assets/a4bbb89e-bfe1-44c4-b317-67302beb3fa7" />
 
 
-### Name:
-### Register Number:
+
+### Name:SIVA k
+### Register Number:26010356
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
