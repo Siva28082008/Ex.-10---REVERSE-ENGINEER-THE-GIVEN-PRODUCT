@@ -31,6 +31,7 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
+[Mouse_A3_Drawing.pdf](https://github.com/user-attachments/files/35817156/Mouse_A3_Drawing.pdf)
 
 ### Output:
 <img width="1919" height="944" alt="{CDFD3338-AB83-4270-8C99-648DD3D65602}" src="https://github.com/user-attachments/assets/a4bbb89e-bfe1-44c4-b317-67302beb3fa7" />
